@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Unity-Projects\\Universe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F31ECB-B371-5F8F-D35F-515C63FA2737}|Assembly-CSharp.csproj|C:\\Unity-Projects\\Universe\\assets\\script\\planetrotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F31ECB-B371-5F8F-D35F-515C63FA2737}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\planetrotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F31ECB-B371-5F8F-D35F-515C63FA2737}|Assembly-CSharp.csproj|c:\\unity-projects\\universe\\assets\\script\\revolution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F31ECB-B371-5F8F-D35F-515C63FA2737}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\revolution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F31ECB-B371-5F8F-D35F-515C63FA2737}|Assembly-CSharp.csproj|c:\\unity-projects\\universe\\assets\\script\\skyboxrotator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F31ECB-B371-5F8F-D35F-515C63FA2737}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\skyboxrotator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SkyboxRotator.cs",
+              "DocumentMoniker": "C:\\Unity-Projects\\Universe\\Assets\\Script\\SkyboxRotator.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SkyboxRotator.cs",
+              "ToolTip": "C:\\Unity-Projects\\Universe\\Assets\\Script\\SkyboxRotator.cs",
+              "RelativeToolTip": "Assets\\Script\\SkyboxRotator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:18:32.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlanetRotation.cs",
+              "DocumentMoniker": "C:\\Unity-Projects\\Universe\\Assets\\Script\\PlanetRotation.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PlanetRotation.cs",
+              "ToolTip": "C:\\Unity-Projects\\Universe\\Assets\\Script\\PlanetRotation.cs",
+              "RelativeToolTip": "Assets\\Script\\PlanetRotation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:36:43.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Revolution.cs",
+              "DocumentMoniker": "C:\\Unity-Projects\\Universe\\Assets\\Script\\Revolution.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Revolution.cs",
+              "ToolTip": "C:\\Unity-Projects\\Universe\\Assets\\Script\\Revolution.cs",
+              "RelativeToolTip": "Assets\\Script\\Revolution.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:23:26.322Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
